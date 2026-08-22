@@ -1,7 +1,6 @@
 {
   "pack": {
-    "description": "kokako - Minecraft Java Edition 26.2 resource pack",
-    "min_format": [88, 0],
-    "max_format": [88, 0]
+    "pack_format": 88,
+    "description": "Kokako — an original grounded-fantasy visual overhaul for Minecraft Java 26.2"
   }
 }
